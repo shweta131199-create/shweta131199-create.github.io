@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shweta — Zoho Developer, MIS Analyst and Business Automation Consultant. Zoho CRM, Books, Creator, Deluge, API integrations and reporting solutions.">
+  <meta name="theme-color" content="#101827">
+  <title>Shweta | Zoho Developer & MIS Analyst</title>
+  <style>
+    :root{
+      --bg:#0b1220;--panel:#111c2e;--panel2:#152238;--text:#edf3fb;
+      --muted:#a8b5c8;--line:rgba(207,222,243,.13);--accent:#7dd3c7;
+      --accent2:#a5b4fc;--white:#fff;--max:1160px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-weight:800;letter-spacing:.04em;font-size:19px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:13px}
+    .navlinks a:hover{color:var(--accent)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;padding:11px 17px;font-weight:700;font-size:13px}
+    .nav-cta,.btn.primary{background:var(--accent);color:#09201f}
+    .btn.secondary{border:1px solid var(--line);color:var(--text)}
+    .hero{padding:104px 0 82px;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(125,211,199,.13),transparent 68%);right:-120px;top:-180px;pointer-events:none}
+    .eyebrow{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.08;letter-spacing:-.045em;max-width:850px;margin:22px 0}
+    h1 em{font-style:normal;color:var(--accent)}
+    .hero p{font-size:17px;color:var(--muted);max-width:700px;margin:0 0 30px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-meta{display:flex;gap:30px;flex-wrap:wrap;margin-top:56px;padding-top:25px;border-top:1px solid var(--line)}
+    .meta-item strong{display:block;font-size:14px}.meta-item span{color:var(--muted);font-size:12px}
+    section{padding:82px 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}
+    h2{font-size:clamp(29px,4vw,42px);line-height:1.15;letter-spacing:-.035em;margin:10px 0 0}
+    .section-head p{max-width:480px;color:var(--muted);margin:0;font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .card{background:linear-gradient(145deg,var(--panel),#0f1929);border:1px solid var(--line);border-radius:15px;padding:24px;min-height:205px}
+    .card .num{font-size:11px;color:var(--accent);letter-spacing:.14em;font-weight:800}
+    h3{font-size:18px;margin:13px 0 8px}
+    .card p,.project p{font-size:13px;color:var(--muted);margin:0}
+    .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px}
+    .tag{font-size:10px;color:#c7d4e6;border:1px solid var(--line);padding:5px 9px;border-radius:30px}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .project{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:26px}
+    .project-top{display:flex;justify-content:space-between;gap:15px;align-items:center}
+    .project-type{font-size:10px;letter-spacing:.13em;color:var(--accent);font-weight:800;text-transform:uppercase}
+    .project h3{font-size:21px;margin:12px 0}
+    .project ul{padding-left:18px;color:var(--muted);font-size:13px}
+    .project li{margin:7px 0}
+    .about{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:start}
+    .about p{color:var(--muted);font-size:15px}
+    .skillbox{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:25px}
+    .skillbox h3{margin-top:0}
+    .skillrow{padding:12px 0;border-bottom:1px solid var(--line)}
+    .skillrow:last-child{border:0}
+    .skillrow strong{display:block;font-size:13px}.skillrow span{font-size:12px;color:var(--muted)}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+    .step{border-top:2px solid var(--accent);padding:17px 13px 0 0}
+    .step b{font-size:11px;color:var(--accent);letter-spacing:.12em}
+    .step h3{font-size:16px}
+    .step p{font-size:12px;color:var(--muted)}
+    .contact{background:linear-gradient(135deg,#14263a,#10202e);border:1px solid var(--line);border-radius:20px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .contact h2{max-width:650px}.contact p{color:var(--muted);font-size:14px}
+    footer{padding:28px 0;color:var(--muted);font-size:12px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .small-note{font-size:11px;color:#8190a6;margin-top:16px}
+    @media(max-width:800px){.navlinks{display:none}.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.process{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:15px}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}nav{height:65px}.nav-cta{padding:9px 12px}.hero{padding:76px 0 60px}.hero-meta{gap:18px}.grid,.projects,.process{grid-template-columns:1fr}section{padding:62px 0}.contact{padding:27px;display:block}.contact .btn{margin-top:12px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">SHWETA<span>.</span></a>
+      <div class="navlinks">
+        <a href="#services">Services</a><a href="#work">Selected Work</a><a href="#about">About</a><a href="#process">Approach</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let's Connect</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+  <div class="wrap">
+    <section class="hero" style="border:0">
+      <div class="eyebrow">Independent Consultant · India · Remote</div>
+      <h1>Making business operations work <em>smarter</em> with Zoho & automation.</h1>
+      <p>I’m Shweta — a Zoho Developer and MIS Analyst with around 5 years of overall professional experience across reporting, business processes and automation. I help teams streamline workflows, organize business data and build practical solutions using the Zoho ecosystem.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:shweta131199@gmail.com?subject=Zoho%20Project%20Enquiry">Discuss a Project ↗</a>
+        <a class="btn secondary" href="#work">Explore My Work</a>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item"><strong>Zoho & Business Automation</strong><span>CRM · Books · Creator · Analytics</span></div>
+        <div class="meta-item"><strong>MIS & Data Reporting</strong><span>Excel · Power BI · SQL</span></div>
+        <div class="meta-item"><strong>Engagement</strong><span>Freelance · Remote · Project-based</span></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-head">
+        <div><div class="eyebrow">What I Do</div><h2>Services & capabilities</h2></div>
+        <p>Practical implementation and automation support focused on making everyday business processes more structured, visible and efficient.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="num">01 / CRM</div><h3>Zoho CRM Configuration</h3><p>CRM setup, modules, fields, layouts, lead processes, workflows and day-to-day sales operations.</p><div class="tags"><span class="tag">Zoho CRM</span><span class="tag">Workflows</span><span class="tag">Data Management</span></div></article>
+        <article class="card"><div class="num">02 / FINANCE</div><h3>Zoho Books Support</h3><p>Books configuration and process support for customers, vendors, transactions, approvals and reporting.</p><div class="tags"><span class="tag">Zoho Books</span><span class="tag">Custom Functions</span><span class="tag">Reports</span></div></article>
+        <article class="card"><div class="num">03 / APPLICATIONS</div><h3>Zoho Creator Solutions</h3><p>Low-code application development, forms, workflows and custom business process solutions.</p><div class="tags"><span class="tag">Zoho Creator</span><span class="tag">Deluge</span><span class="tag">Forms</span></div></article>
+        <article class="card"><div class="num">04 / INTEGRATION</div><h3>Deluge & API Automation</h3><p>Custom functions, REST API integrations, data exchange and automation between business applications.</p><div class="tags"><span class="tag">Deluge</span><span class="tag">REST API</span><span class="tag">JSON</span></div></article>
+        <article class="card"><div class="num">05 / ANALYTICS</div><h3>MIS & Business Reporting</h3><p>Daily, weekly and monthly reporting, data validation, reconciliation and dashboard development.</p><div class="tags"><span class="tag">Advanced Excel</span><span class="tag">Power BI</span><span class="tag">SQL</span></div></article>
+        <article class="card"><div class="num">06 / AUTOMATION</div><h3>Workflow Improvement</h3><p>Reviewing repetitive processes and translating business requirements into structured, maintainable workflows.</p><div class="tags"><span class="tag">Process Mapping</span><span class="tag">Google Apps Script</span><span class="tag">Automation</span></div></article>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="section-head">
+        <div><div class="eyebrow">Selected Work</div><h2>Projects & practical experience</h2></div>
+        <p>A selection of solution areas and systems I have worked on. Project descriptions are kept high-level to respect client confidentiality.</p>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <div class="project-top"><span class="project-type">Zoho CRM · Lead Operations</span><span class="tag">01</span></div>
+          <h3>Lead Management & CRM Automation</h3>
+          <p>Supporting lead operations and CRM data workflows for a business environment.</p>
+          <ul><li>Lead data import and field mapping support.</li><li>Workflow automation and lead status update processes.</li><li>Duplicate-aware data handling and reporting requirements.</li></ul>
+          <div class="tags"><span class="tag">Zoho CRM</span><span class="tag">Deluge</span><span class="tag">Data Operations</span></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-type">Zoho Books · Finance Operations</span><span class="tag">02</span></div>
+          <h3>Books Process & Vendor Workflows</h3>
+          <p>Working with finance and vendor-related processes inside Zoho Books.</p>
+          <ul><li>Vendor and transaction process support.</li><li>Custom function and approval workflow troubleshooting.</li><li>Operational reporting and process validation.</li></ul>
+          <div class="tags"><span class="tag">Zoho Books</span><span class="tag">Custom Functions</span><span class="tag">Workflows</span></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-type">Manufacturing · Operations System</span><span class="tag">03</span></div>
+          <h3>Manufacturing Workflow Applications</h3>
+          <p>Exploring and building structured workflows for inventory and manufacturing operations.</p>
+          <ul><li>Inventory movement and stock visibility concepts.</li><li>Production stages, work tracking and operational dashboards.</li><li>Database-backed application planning and testing.</li></ul>
+          <div class="tags"><span class="tag">Operations</span><span class="tag">Inventory</span><span class="tag">ERP Concepts</span></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="project-type">MIS · Business Intelligence</span><span class="tag">04</span></div>
+          <h3>MIS Reporting & Data Analysis</h3>
+          <p>Developing reporting processes that help teams monitor performance and make informed decisions.</p>
+          <ul><li>Advanced Excel reports and data reconciliation.</li><li>Dashboarding and KPI reporting.</li><li>Data preparation, validation and structured tracking.</li></ul>
+          <div class="tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">SQL</span></div>
+        </article>
+      </div>
+      <p class="small-note">Note: These are concise summaries of experience and solution areas, not claims of quantified client outcomes or certifications.</p>
+    </section>
+
+    <section id="about">
+      <div class="about">
+        <div>
+          <div class="eyebrow">About Me</div>
+          <h2>Connecting business needs with practical technology.</h2>
+          <p>I bring together MIS reporting, business process understanding and Zoho development to help organizations improve the way they manage information and daily operations.</p>
+          <p>My experience includes working with business data, reporting requirements, workflow improvements and Zoho applications. I enjoy understanding the actual business problem first, then shaping a solution that is useful, maintainable and easy for teams to work with.</p>
+          <p>I’m open to freelance projects, remote consulting and collaboration with businesses or implementation partners.</p>
+          <div class="actions"><a class="btn secondary" href="https://www.linkedin.com/in/shweta-50057a195" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
+        </div>
+        <aside class="skillbox">
+          <h3>Technical toolkit</h3>
+          <div class="skillrow"><strong>Zoho Ecosystem</strong><span>CRM · Books · Creator · Analytics · Commerce · SalesIQ</span></div>
+          <div class="skillrow"><strong>Development & Integration</strong><span>Deluge · REST APIs · JSON · Webhooks · Custom Functions</span></div>
+          <div class="skillrow"><strong>Data & Reporting</strong><span>Advanced Excel · Power BI · SQL · Looker Studio · Tableau</span></div>
+          <div class="skillrow"><strong>Automation & Productivity</strong><span>Google Apps Script · Workflows · Power Query · Google Sheets</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="section-head">
+        <div><div class="eyebrow">My Approach</div><h2>From requirement to working solution</h2></div>
+        <p>A clear, collaborative process keeps project scope, communication and delivery expectations aligned.</p>
+      </div>
+      <div class="process">
+        <div class="step"><b>STEP 01</b><h3>Understand</h3><p>Discuss the business requirement, current process and expected outcome.</p></div>
+        <div class="step"><b>STEP 02</b><h3>Plan</h3><p>Define scope, solution approach, dependencies and estimated effort.</p></div>
+        <div class="step"><b>STEP 03</b><h3>Build & Test</h3><p>Configure, automate, validate and review the solution against requirements.</p></div>
+        <div class="step"><b>STEP 04</b><h3>Handover</h3><p>Walk through the solution, share documentation and support the transition.</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <div><div class="eyebrow">Start a Conversation</div><h2>Have a Zoho or business automation requirement?</h2><p>Share your project scope, current challenges or collaboration idea. Let’s discuss how I can help.</p><p><strong>Email:</strong> shweta131199@gmail.com</p></div>
+        <a class="btn primary" href="mailto:shweta131199@gmail.com?subject=Project%20Enquiry%20-%20Shweta">Send an Enquiry ↗</a>
+      </div>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap footer-inner"><span>© <span id="year"></span> Shweta. Zoho Developer · MIS Analyst.</span><span>Built for professional collaboration.</span></div>
+</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
